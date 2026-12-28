@@ -135,7 +135,7 @@ jobs:
     - name: Test in ReactOS
       if: ${{ contains(fromJSON('{"x86_64":[],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":["tar"],"loongarch64":[],"armv7":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'sshfs') }}
       id: test
-      uses: vmactions/reactos-vm@e262be3c78cc792b57fc58e285f765141eb6380a
+      uses: vmactions/reactos-vm@056c5b46262eb1893aedc93c6105716395da8fad
       with:
         envs: 'DEBUG MYTOKEN MYTOKEN2'
         prepare: |
@@ -301,7 +301,7 @@ jobs:
     - name: Test in ReactOS
       if: ${{ contains(fromJSON('{"x86_64":[],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":["tar"],"loongarch64":[],"armv7":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'nfs') }}
       id: test
-      uses: vmactions/reactos-vm@e262be3c78cc792b57fc58e285f765141eb6380a
+      uses: vmactions/reactos-vm@056c5b46262eb1893aedc93c6105716395da8fad
       with:
         envs: 'DEBUG MYTOKEN MYTOKEN2'
         prepare: |
@@ -530,7 +530,7 @@ jobs:
     - name: Test in ReactOS
       if: ${{ contains(fromJSON('{"x86_64":[],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":["tar"],"loongarch64":[],"armv7":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'scp') }}
       id: test
-      uses: vmactions/reactos-vm@e262be3c78cc792b57fc58e285f765141eb6380a
+      uses: vmactions/reactos-vm@056c5b46262eb1893aedc93c6105716395da8fad
       with:
         envs: 'DEBUG MYTOKEN MYTOKEN2'
         prepare: |
@@ -657,7 +657,7 @@ jobs:
     - name: Test in ReactOS
       if: ${{ contains('{"x86_64":[],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":["tar"],"loongarch64":[],"armv7":[]}', 'tar') }}
       id: test
-      uses: vmactions/reactos-vm@e262be3c78cc792b57fc58e285f765141eb6380a
+      uses: vmactions/reactos-vm@056c5b46262eb1893aedc93c6105716395da8fad
       with:
         mem: 4096
         debug: true
@@ -727,7 +727,7 @@ jobs:
     - name: Test in ReactOS
       if: ${{ contains('{"x86_64":[],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":["tar"],"loongarch64":[],"armv7":[]}', '9p') }}
       id: test
-      uses: vmactions/reactos-vm@e262be3c78cc792b57fc58e285f765141eb6380a
+      uses: vmactions/reactos-vm@056c5b46262eb1893aedc93c6105716395da8fad
       with:
         mem: 4096
         debug: true
@@ -855,7 +855,7 @@ jobs:
     - name: Test in ReactOS
       if: ${{ contains(fromJSON('{"x86_64":[],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":["tar"],"loongarch64":[],"armv7":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'rsync') }}
       id: test
-      uses: vmactions/reactos-vm@e262be3c78cc792b57fc58e285f765141eb6380a
+      uses: vmactions/reactos-vm@056c5b46262eb1893aedc93c6105716395da8fad
       with:
         envs: 'MYTOKEN MYTOKEN2'
         prepare: |
@@ -952,7 +952,7 @@ jobs:
         sparse-checkout-cone-mode: true
     - name: Test in ReactOS
       id: test
-      uses: vmactions/reactos-vm@e262be3c78cc792b57fc58e285f765141eb6380a
+      uses: vmactions/reactos-vm@056c5b46262eb1893aedc93c6105716395da8fad
       with:
         debug: true
         debug-on-error: ${{ vars.DEBUG_ON_ERROR }}
@@ -1034,7 +1034,7 @@ jobs:
         echo "LOOKUP=$lookup" >>"$GITHUB_ENV"
     - name: Test in ReactOS
       continue-on-error: true
-      uses: vmactions/reactos-vm@e262be3c78cc792b57fc58e285f765141eb6380a
+      uses: vmactions/reactos-vm@056c5b46262eb1893aedc93c6105716395da8fad
       with:
         debug: true
         dns-server: ${{ env.DNS_SERVER }}
@@ -1126,7 +1126,7 @@ jobs:
         sparse-checkout-cone-mode: true
     - name: Test in ReactOS
       id: test
-      uses: vmactions/reactos-vm@e262be3c78cc792b57fc58e285f765141eb6380a
+      uses: vmactions/reactos-vm@056c5b46262eb1893aedc93c6105716395da8fad
       with:
         arch: ${{ matrix.arch }}
         debug: true
@@ -1174,7 +1174,7 @@ jobs:
     - name: Test in ReactOS
       if: ${{ contains(fromJSON('{"x86_64":[],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":["tar"],"loongarch64":[],"armv7":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/reactos-vm@e262be3c78cc792b57fc58e285f765141eb6380a
+      uses: vmactions/reactos-vm@056c5b46262eb1893aedc93c6105716395da8fad
       with:
         envs: 'MYTOKEN MYTOKEN2'
         prepare: |
@@ -1285,7 +1285,7 @@ jobs:
     - name: Test in ReactOS
       if: ${{ contains(fromJSON('{"x86_64":[],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":["tar"],"loongarch64":[],"armv7":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/reactos-vm@e262be3c78cc792b57fc58e285f765141eb6380a
+      uses: vmactions/reactos-vm@056c5b46262eb1893aedc93c6105716395da8fad
       with:
         mem: 4096
         debug: true
@@ -1342,7 +1342,7 @@ jobs:
     - name: Test in ReactOS
       if: ${{ contains(fromJSON('{"x86_64":[],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":["tar"],"loongarch64":[],"armv7":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/reactos-vm@e262be3c78cc792b57fc58e285f765141eb6380a
+      uses: vmactions/reactos-vm@056c5b46262eb1893aedc93c6105716395da8fad
       with:
         mem: 4096
         debug: true
@@ -1417,7 +1417,7 @@ jobs:
     - name: Test in ReactOS
       if: ${{ contains(fromJSON('{"x86_64":[],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":["tar"],"loongarch64":[],"armv7":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/reactos-vm@e262be3c78cc792b57fc58e285f765141eb6380a
+      uses: vmactions/reactos-vm@056c5b46262eb1893aedc93c6105716395da8fad
       with:
         mem: 4096
         debug: true
@@ -1473,7 +1473,7 @@ jobs:
     - name: Test in ReactOS
       if: ${{ contains(fromJSON('{"x86_64":[],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":["tar"],"loongarch64":[],"armv7":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/reactos-vm@e262be3c78cc792b57fc58e285f765141eb6380a
+      uses: vmactions/reactos-vm@056c5b46262eb1893aedc93c6105716395da8fad
       with:
         mem: 4096
         debug: true
@@ -1542,7 +1542,7 @@ jobs:
     - name: Test in ReactOS
       id: testerr
       continue-on-error: true
-      uses: vmactions/reactos-vm@e262be3c78cc792b57fc58e285f765141eb6380a
+      uses: vmactions/reactos-vm@056c5b46262eb1893aedc93c6105716395da8fad
       with:
         debug: true
         # A command that EXISTS and fails, rather than `false` or a made-up
@@ -1588,7 +1588,7 @@ jobs:
     - name: Test in ReactOS
       id: testpass
       continue-on-error: true
-      uses: vmactions/reactos-vm@e262be3c78cc792b57fc58e285f765141eb6380a
+      uses: vmactions/reactos-vm@056c5b46262eb1893aedc93c6105716395da8fad
       with:
         debug: true
         # No `true` and no double quotes: this body runs on every guest, and
